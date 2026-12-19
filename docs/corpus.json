@@ -6,7 +6,7 @@
   {
    "id": 0,
    "file": "lumen_remote_work_policy.txt",
-   "folder": "sample_data/extracted_texts",
+   "folder": "data/extracted_texts",
    "label": "Extracted text",
    "split": "sentence",
    "text": "LUMEN ROBOTICS Remote Work and Equipment Policy Version 3.2, effective January 1, 2026. This sample document describes a fictional company and is used to demonstrate document question answering. PURPOSE AND SCOPE This policy applies to all full-time and part-time employees of Lumen Robotics, including engineers working on the Atlas warehouse robot platform. Contractors follow the terms in their individual agreements. WORK LOCATIONS Employees may work remotely up to three days per week, with Tuesday and Thursday set as shared office days at the Cambridge headquarters. Team leads can approve fully remote arrangements for roles that do not require lab access. Hardware lab staff must be on site at least four days per week because robot testing cannot be done remotely. CORE HOURS Core collaboration hours are 10:00 to 15:00 Eastern Time, Monday through Friday. Outside core hours, employees may set their own schedules as long as they meet project deadlines. EQUIPMENT Every new employee receives a laptop, a 27-inch monitor, a keyboard and a headset on their first day. Remote employees also receive a one-time home office stipend of $750 for a desk, chair or lighting. Laptops are replaced every three years, or sooner if the IT team confirms a hardware failure. INTERNET AND EXPENSES Lumen Robotics reimburses up to $60 per month for home internet for employees who work remotely at least two days a week. Expense reports must be submitted through the Ledgerly portal within 30 days of the purchase date. Receipts are required for any single expense over $25. SECURITY REQUIREMENTS All company devices must use full-disk encryption and the approved password manager. Employees must connect through the company VPN before accessing source code, customer data or robot telemetry. Public Wi-Fi may only be used with the VPN turned on. Lost or stolen devices must be reported to the security team within 24 hours. TRAVEL TO HEADQUARTERS Fully remote employees are expected to visit headquarters for the quarterly planning week, and the company covers economy airfare and up to three nights of hotel. LEAVE AND TIME OFF Full-time employees receive 20 days of paid vacation per year and 10 company holidays. Unused vacation of up to five days can be carried over into the next calendar year. Questions about this policy can be sent to the People Operations team at people-ops@lumenrobotics.example.",
@@ -64,7 +64,7 @@
   {
    "id": 1,
    "file": "lumen_remote_work_policy_non-technical_reader.txt",
-   "folder": "sample_data/profession_summaries",
+   "folder": "data/profession_summaries",
    "label": "Non-technical summary",
    "split": "sentence",
    "text": "Lumen Robotics lets most of its staff split their week between home and the office. You can work from home up to three days a week, and everyone comes into the Cambridge office on Tuesdays and Thursdays. People who test robots in the lab need to be there at least four days a week. When you join, you get a laptop, a screen, a keyboard and a headset, plus $750 to buy a desk, chair or lamp for home. If you work from home at least two days a week, the company also covers up to $60 a month of your internet bill. You get 20 days of paid vacation a year, and you can carry up to five unused days into the next year.",
@@ -88,7 +88,7 @@
   {
    "id": 2,
    "file": "lumen_remote_work_policy_student.txt",
-   "folder": "sample_data/profession_summaries",
+   "folder": "data/profession_summaries",
    "label": "Student summary",
    "split": "sentence",
    "text": "This policy explains how employees at Lumen Robotics, a fictional robotics company, can work from home. Most people can work remotely up to three days a week and come into the Cambridge office on Tuesdays and Thursdays. New hires get a laptop, a monitor and a $750 allowance to set up a home desk. The company also pays up to $60 a month for home internet, as long as receipts are submitted on time. To keep data safe, everyone must use encryption, a password manager and the company VPN.",
@@ -110,7 +110,7 @@
   {
    "id": 3,
    "file": "lumen_remote_work_policy_technical_professional.txt",
-   "folder": "sample_data/profession_summaries",
+   "folder": "data/profession_summaries",
    "label": "Technical summary",
    "split": "sentence",
    "text": "Lumen Robotics Remote Work and Equipment Policy, version 3.2, effective January 1, 2026.\n\nWork model: hybrid by default, with up to three remote days per week and Tuesday and Thursday as on-site days in Cambridge. Fully remote roles require team lead approval and no lab dependency. Hardware lab staff are on site at least four days per week. Core hours are 10:00 to 15:00 Eastern Time.\n\nEquipment and expenses: standard kit is a laptop, a 27-inch monitor, a keyboard and a headset, with a three-year laptop refresh cycle. Remote staff receive a one-time $750 home office stipend and up to $60 per month for internet if they are remote at least two days a week. Expenses go through the Ledgerly portal within 30 days, with receipts required above $25.\n\nSecurity controls: full-disk encryption and an approved password manager on all devices, mandatory VPN for source code, customer data and robot telemetry, VPN required on public Wi-Fi, and reporting of lost or stolen devices within 24 hours.",

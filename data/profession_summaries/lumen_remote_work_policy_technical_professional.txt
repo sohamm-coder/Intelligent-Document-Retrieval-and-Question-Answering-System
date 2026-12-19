@@ -1,0 +1,7 @@
+Lumen Robotics Remote Work and Equipment Policy, version 3.2, effective January 1, 2026.
+
+Work model: hybrid by default, with up to three remote days per week and Tuesday and Thursday as on-site days in Cambridge. Fully remote roles require team lead approval and no lab dependency. Hardware lab staff are on site at least four days per week. Core hours are 10:00 to 15:00 Eastern Time.
+
+Equipment and expenses: standard kit is a laptop, a 27-inch monitor, a keyboard and a headset, with a three-year laptop refresh cycle. Remote staff receive a one-time $750 home office stipend and up to $60 per month for internet if they are remote at least two days a week. Expenses go through the Ledgerly portal within 30 days, with receipts required above $25.
+
+Security controls: full-disk encryption and an approved password manager on all devices, mandatory VPN for source code, customer data and robot telemetry, VPN required on public Wi-Fi, and reporting of lost or stolen devices within 24 hours.
