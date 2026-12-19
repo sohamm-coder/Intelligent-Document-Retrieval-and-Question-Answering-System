@@ -199,7 +199,9 @@ vector_index/
 
 docs/                     # GitHub Pages site (index.html, app.js, styles.css, corpus.json)
 
-scripts/export_corpus.py  # regenerates docs/corpus.json from data/
+sample_data/              # fictional demo document used by the site
+
+scripts/export_corpus.py  # regenerates docs/corpus.json
 
 ocr_extract.py
 
@@ -258,10 +260,11 @@ The site in `docs/` is served by GitHub Pages straight from the `master` branch.
 
 1. In the repository, open **Settings → Pages**, set **Source** to **Deploy from a branch**, and pick `master` and `/docs` (one time).
 2. Push to `master`. The site is published at https://docqa.sohammahajan.com (custom domain set in Settings → Pages).
-3. After adding or re-processing documents, refresh the site's data:
+3. The live demo indexes a fictional sample document in `sample_data/` (a remote work policy for "Lumen Robotics"). To rebuild the site's data:
 
 ```
-python scripts/export_corpus.py
+python scripts/export_corpus.py sample_data   # demo document
+python scripts/export_corpus.py               # or your own documents in data/
 ```
 
 Phone numbers are stripped from the exported text because the site is public.

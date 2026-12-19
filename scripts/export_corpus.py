@@ -7,13 +7,16 @@ retrieves over exactly the chunks the Python pipeline indexes.
 Phone numbers are removed before export because the site is public.
 
 Run from the repo root:
-    python scripts/export_corpus.py
+    python scripts/export_corpus.py              # index data/
+    python scripts/export_corpus.py sample_data  # index the demo document
 """
 import json
 import os
 import re
+import sys
 
-SOURCE_DIRS = ["data/extracted_texts", "data/profession_summaries"]
+ROOT = sys.argv[1] if len(sys.argv) > 1 else "data"
+SOURCE_DIRS = [os.path.join(ROOT, "extracted_texts"), os.path.join(ROOT, "profession_summaries")]
 OUTPUT_PATH = os.path.join("docs", "corpus.json")
 WINDOW_SIZE = 4
 STRIDE = 1

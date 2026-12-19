@@ -355,7 +355,7 @@ async function ask(question) {
       setStep("generate", "skipped");
       if (topScore < NO_MATCH) {
         showAnswer("No close match", "Nothing in the indexed document matches this question closely.",
-          `The best passage scored ${topScore.toFixed(2)}. Try asking about education, experience, projects or skills.`);
+          `The best passage scored ${topScore.toFixed(2)}. Try asking about remote work, equipment, expenses, security or time off.`);
       } else {
         showAnswer("Best-matching passage", extractive,
           `From the ${bestDoc.label.toLowerCase()}, similarity ${state.best.score.toFixed(2)}. Add an OpenAI key above to have GPT write the answer from the ${k} highlighted passages.`);
@@ -494,6 +494,7 @@ async function init() {
   renderWindowDemo();
   renderStats();
   renderViewer();
+  $("#search-step").textContent = `Search ${state.corpus.chunks.length} chunks`;
   wire();
 }
 
