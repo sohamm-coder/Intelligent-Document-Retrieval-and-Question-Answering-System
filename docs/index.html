@@ -56,8 +56,8 @@
             <p class="sheet-line w50"></p>
           </div>
           <figcaption>
-            <span class="q">“Which vector database does the DocuQuery project use?”</span>
-            <span class="a">FAISS, with sentence embeddings and the OpenAI API for answers.</span>
+            <span class="q">“How much is the home office stipend?”</span>
+            <span class="a">$750, paid once, for a desk, chair or lighting.</span>
           </figcaption>
         </figure>
       </div>
@@ -93,9 +93,10 @@
           </div>
           <div class="merge-arrow" aria-hidden="true"></div>
           <article class="textfile">
-            <header><code>Soham_Mahajan_MSCS25.txt</code><span>merged, cleaned</span></header>
+            <header><code>lumen_remote_work_policy.txt</code><span>merged, cleaned</span></header>
             <p id="extract-preview" class="textfile-body"></p>
           </article>
+          <p class="sample-note">The document on this page is a sample policy for Lumen Robotics, a fictional company written for this demo.</p>
         </div>
       </div>
     </section>
@@ -106,7 +107,7 @@
         <div class="stage-head">
           <p class="step">Stage 2 of 4 <code>generate_summaries.py</code></p>
           <h2 id="summarize-h">One document, three readers</h2>
-          <p><code>facebook/bart-large-cnn</code> condenses the text in 1,024-character chunks. GPT-3.5 Turbo then rewrites that base summary for a student, a technical professional and a non-technical reader. The summaries are cached and indexed alongside the original, so questions can match either level of detail.</p>
+          <p><code>facebook/bart-large-cnn</code> condenses the text in 1,024-character chunks. GPT-3.5 Turbo then rewrites that base summary for a student, a technical professional and a non-technical reader. The summaries are cached and indexed alongside the original, so questions can match either level of detail. For the sample document, the three summaries were written by an LLM from the same audience prompts.</p>
         </div>
         <div class="summaries">
           <div class="tabs" role="tablist" aria-label="Audience">
@@ -172,21 +173,21 @@
         <div class="stage-head narrow">
           <p class="step">Stage 4 of 4 <code>search_sentences.py</code></p>
           <h2 id="answer-h">Ask the indexed document</h2>
-          <p>This runs the real retrieval step in your browser: the same MiniLM model embeds your question, it is scored against all 26 chunks, and the top matches are highlighted in the source text. Add an OpenAI key to have a GPT model write the answer from those passages with the project's RAG prompt.</p>
+          <p>This runs the real retrieval step in your browser: the same MiniLM model embeds your question, it is scored against every chunk in the index, and the top matches are highlighted in the source text. Add an OpenAI key to have a GPT model write the answer from those passages with the project's RAG prompt.</p>
         </div>
 
         <div class="qa-grid">
           <div class="qa-left">
             <form id="ask-form" class="ask" autocomplete="off">
               <label for="question" class="sr-only">Your question</label>
-              <input id="question" name="question" type="text" placeholder="e.g. What did he build at Bajaj Allianz?" required>
+              <input id="question" name="question" type="text" placeholder="How much is the internet reimbursement?" required>
               <button class="btn btn-primary" type="submit" id="ask-btn">Ask</button>
             </form>
             <div class="suggest" aria-label="Example questions">
-              <button type="button">Which vector database does DocuQuery use?</button>
-              <button type="button">What is his GPA at UMass?</button>
-              <button type="button">What research is he doing on optimizers?</button>
-              <button type="button">How was the CI/CD pipeline deployed?</button>
+              <button type="button">How many days can I work from home?</button>
+              <button type="button">What equipment do new employees get?</button>
+              <button type="button">When must a lost laptop be reported?</button>
+              <button type="button">How much vacation carries over?</button>
             </div>
 
             <div class="controls">
@@ -206,7 +207,7 @@
             <ol class="pipeline-status" id="status" aria-live="polite">
               <li data-step="model">Load embedding model</li>
               <li data-step="embed">Embed question</li>
-              <li data-step="search">Search 26 chunks</li>
+              <li data-step="search" id="search-step">Search the index</li>
               <li data-step="generate">Write answer</li>
             </ol>
             <p class="progress" id="progress" hidden></p>
