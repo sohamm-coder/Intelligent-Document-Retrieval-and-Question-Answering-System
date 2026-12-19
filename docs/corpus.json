@@ -1,0 +1,289 @@
+{
+ "model": "sentence-transformers/all-MiniLM-L6-v2",
+ "window_size": 4,
+ "stride": 1,
+ "documents": [
+  {
+   "id": 0,
+   "file": "Soham_Mahajan_MSCS25.txt",
+   "folder": "data/extracted_texts",
+   "label": "Extracted text",
+   "split": "sentence",
+   "text": "SOHAM MAHAJAN smahajan1101@gmail.com| linkedin.com/sohammahajan | github.com/sohammahajan | Boston, MA SKILLS Languages / Frameworks: Python, C/C++, Go, SQL, R, Bash, Flask, FastAPI, PySpark AI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy Database / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake, Teradata, Pinecone, Qdrant, FAISS Cloud & MLOps: AWS (S3, Glue, SageMaker, EC2, Redshift), Azure, Docker, Kubernetes, GitHub Actions, Jenkins EDUCATION University Of Massachusetts Jan 2024 Aug 2025 Master of Science - Computer Science | GPA: 3.85/4 Vice President and College of Engineering Senator, Graduate Student Senate (GSS) Relevant Coursework: Advanced Machine Learning, Artificial Intelligence, Big Data Analytics, Database Design University Of Mumbai, India June 2019 - May 2023 Bachelor of Engineering - Computer Engineering | CGPA: 8.93/10 EXPERIENCE Bajaj Allianz Jan 2023 Dec 2023 Machine Learning Intern Designed and implemented real-time data pipelines using AWS and Databricks, improving processing efficiency time by 20%. Developed ML models for predictive inventory management using time-series forecasting and anomaly detection algorithms to anticipate stock demand, preventing shortages. Developed AI chatbot for inventory tracking, reducing stockout incidents by 20% through ML-based purchase predictions. Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%. DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance. Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing. Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%. RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks. Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior. Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency. Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance. TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization. Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making. DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS). Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search. Deployed across domains like finance, operations and marketing for insights. AutoDeployX: CI/CD Automation Framework Designed a full CI/CD pipeline that runs unit tests, performs linting, builds Docker images and scans for vulnerabilities. Integrated GitHub Actions for automatic deployment to an EC2-hosted environment with post-deployment alerts sent to Slack.",
+   "sentences": [
+    "SOHAM MAHAJAN smahajan1101@gmail.com| linkedin.com/sohammahajan | github.com/sohammahajan | Boston, MA SKILLS Languages / Frameworks: Python, C/C++, Go, SQL, R, Bash, Flask, FastAPI, PySpark AI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy Database / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake, Teradata, Pinecone, Qdrant, FAISS Cloud & MLOps: AWS (S3, Glue, SageMaker, EC2, Redshift), Azure, Docker, Kubernetes, GitHub Actions, Jenkins EDUCATION University Of Massachusetts Jan 2024 Aug 2025 Master of Science - Computer Science | GPA: 3.85/4 Vice President and College of Engineering Senator, Graduate Student Senate (GSS) Relevant Coursework: Advanced Machine Learning, Artificial Intelligence, Big Data Analytics, Database Design University Of Mumbai, India June 2019 - May 2023 Bachelor of Engineering - Computer Engineering | CGPA: 8.93/10 EXPERIENCE Bajaj Allianz Jan 2023 Dec 2023 Machine Learning Intern Designed and implemented real-time data pipelines using AWS and Databricks, improving processing efficiency time by 20%.",
+    "Developed ML models for predictive inventory management using time-series forecasting and anomaly detection algorithms to anticipate stock demand, preventing shortages.",
+    "Developed AI chatbot for inventory tracking, reducing stockout incidents by 20% through ML-based purchase predictions.",
+    "Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%.",
+    "DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance.",
+    "Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing.",
+    "Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%.",
+    "RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks.",
+    "Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior.",
+    "Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency.",
+    "Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance.",
+    "TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization.",
+    "Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making.",
+    "DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS).",
+    "Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search.",
+    "Deployed across domains like finance, operations and marketing for insights.",
+    "AutoDeployX: CI/CD Automation Framework Designed a full CI/CD pipeline that runs unit tests, performs linting, builds Docker images and scans for vulnerabilities.",
+    "Integrated GitHub Actions for automatic deployment to an EC2-hosted environment with post-deployment alerts sent to Slack."
+   ],
+   "display": [
+    "SOHAM MAHAJAN smahajan1101@gmail.com| linkedin.com/sohammahajan | github.com/sohammahajan | Boston, MA SKILLS Languages / Frameworks: Python, C/C++, Go, SQL, R, Bash, Flask, FastAPI, PySpark AI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy Database / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake, Teradata, Pinecone, Qdrant, FAISS Cloud & MLOps: AWS (S3, Glue, SageMaker, EC2, Redshift), Azure, Docker, Kubernetes, GitHub Actions, Jenkins EDUCATION University Of Massachusetts Jan 2024 Aug 2025 Master of Science - Computer Science | GPA: 3.85/4 Vice President and College of Engineering Senator, Graduate Student Senate (GSS) Relevant Coursework: Advanced Machine Learning, Artificial Intelligence, Big Data Analytics, Database Design University Of Mumbai, India June 2019 - May 2023 Bachelor of Engineering - Computer Engineering | CGPA: 8.93/10 EXPERIENCE Bajaj Allianz Jan 2023 Dec 2023 Machine Learning Intern Designed and implemented real-time data pipelines using AWS and Databricks, improving processing efficiency time by 20%.",
+    "Developed ML models for predictive inventory management using time-series forecasting and anomaly detection algorithms to anticipate stock demand, preventing shortages.",
+    "Developed AI chatbot for inventory tracking, reducing stockout incidents by 20% through ML-based purchase predictions.",
+    "Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%.",
+    "DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance.",
+    "Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing.",
+    "Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%.",
+    "RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks.",
+    "Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior.",
+    "Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency.",
+    "Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance.",
+    "TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization.",
+    "Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making.",
+    "DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS).",
+    "Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search.",
+    "Deployed across domains like finance, operations and marketing for insights.",
+    "AutoDeployX: CI/CD Automation Framework Designed a full CI/CD pipeline that runs unit tests, performs linting, builds Docker images and scans for vulnerabilities.",
+    "Integrated GitHub Actions for automatic deployment to an EC2-hosted environment with post-deployment alerts sent to Slack."
+   ]
+  },
+  {
+   "id": 1,
+   "file": "Soham_Mahajan_MSCS25_non-technical_reader.txt",
+   "folder": "data/profession_summaries",
+   "label": "Non-technical summary",
+   "split": "sentence",
+   "text": "Hello! I'm Soham Mahajan, a Software Engineer based in Boston. I have experience with various programming languages like Python, C/C++, and SQL, as well as frameworks like Flask and PySpark. I also have knowledge in AI/ML tools such as PyTorch and TensorFlow. In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau. I also worked on projects involving natural language interfaces and predictive analytics. At AutoDeployX, I designed a CI/CD automation framework that includes unit testing, Docker image building, and vulnerability scanning. Feel free to reach out to me for more information or to connect on LinkedIn!",
+   "sentences": [
+    "Hello!",
+    "I'm Soham Mahajan, a Software Engineer based in Boston.",
+    "I have experience with various programming languages like Python, C/C++, and SQL, as well as frameworks like Flask and PySpark.",
+    "I also have knowledge in AI/ML tools such as PyTorch and TensorFlow.",
+    "In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau.",
+    "I also worked on projects involving natural language interfaces and predictive analytics.",
+    "At AutoDeployX, I designed a CI/CD automation framework that includes unit testing, Docker image building, and vulnerability scanning.",
+    "Feel free to reach out to me for more information or to connect on LinkedIn!"
+   ],
+   "display": [
+    "Hello!",
+    "I'm Soham Mahajan, a Software Engineer based in Boston.",
+    "I have experience with various programming languages like Python, C/C++, and SQL, as well as frameworks like Flask and PySpark.",
+    "I also have knowledge in AI/ML tools such as PyTorch and TensorFlow.",
+    "In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau.",
+    "I also worked on projects involving natural language interfaces and predictive analytics.",
+    "At AutoDeployX, I designed a CI/CD automation framework that includes unit testing, Docker image building, and vulnerability scanning.",
+    "Feel free to reach out to me for more information or to connect on LinkedIn!"
+   ]
+  },
+  {
+   "id": 2,
+   "file": "Soham_Mahajan_MSCS25_student.txt",
+   "folder": "data/profession_summaries",
+   "label": "Student summary",
+   "split": "sentence",
+   "text": "Soham Mahajan is a skilled software engineer with experience in Python, C/C++, Go, SQL, R, and Bash. He has worked on projects involving AI/ML technologies such as PyTorch and TensorFlow, as well as databases like Oracle, MySQL, and PostgreSQL. At DIGITebl Private Limited, he developed REST APIs using Flask and PyTest, built real-time data pipelines, and implemented a natural language interface for translating English queries into SQL. Soham also designed a CI/CD automation framework for AutoDeployX, integrating GitHub Actions for automatic deployment to an EC2-hosted environment.",
+   "sentences": [
+    "Soham Mahajan is a skilled software engineer with experience in Python, C/C++, Go, SQL, R, and Bash.",
+    "He has worked on projects involving AI/ML technologies such as PyTorch and TensorFlow, as well as databases like Oracle, MySQL, and PostgreSQL.",
+    "At DIGITebl Private Limited, he developed REST APIs using Flask and PyTest, built real-time data pipelines, and implemented a natural language interface for translating English queries into SQL.",
+    "Soham also designed a CI/CD automation framework for AutoDeployX, integrating GitHub Actions for automatic deployment to an EC2-hosted environment."
+   ],
+   "display": [
+    "Soham Mahajan is a skilled software engineer with experience in Python, C/C++, Go, SQL, R, and Bash.",
+    "He has worked on projects involving AI/ML technologies such as PyTorch and TensorFlow, as well as databases like Oracle, MySQL, and PostgreSQL.",
+    "At DIGITebl Private Limited, he developed REST APIs using Flask and PyTest, built real-time data pipelines, and implemented a natural language interface for translating English queries into SQL.",
+    "Soham also designed a CI/CD automation framework for AutoDeployX, integrating GitHub Actions for automatic deployment to an EC2-hosted environment."
+   ]
+  },
+  {
+   "id": 3,
+   "file": "Soham_Mahajan_MSCS25_technical_professional.txt",
+   "folder": "data/profession_summaries",
+   "label": "Technical summary",
+   "split": "fixed",
+   "text": "Contact Information\nName: Soham Mahajan\nEmail: smahajan1101@gmail.com\nLinkedIn: linkedin.com/sohammahajAn\nLocation: Boston, MA\n\nTechnical Skills\nLanguages / Frameworks: Python, C/C++, Go, SQL, R, Bash, Flask, FastAPI, PySpark\nAI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy\nDatabase / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake, Teradata, Pinecone, Qdrant, FAISS\nCloud & MLOps: AWS \n\nWork Experience\nCompany: DIGITebl Private Limited \nPosition: Software Engineer Intern \nDuration: Sep 2020 - Jan 2021\n\nResponsibilities:\n- Built REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a natural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decision-making \n- Engineered scalable pipelines for processing over 200K PDF files\n\nProject Experience\nProject: AutoDeployX CI/CD Automation Framework\nResponsibilities:\n- Designed a full CI/CD pipeline incorporating unit tests, linting, Docker image building, and vulnerability scanning \n- Integrated GitHub Actions for automatic deployment to an EC2-hosted environment \n- Set up post-deployment alerts to be sent to Slack for notification purposes",
+   "sentences": [
+    "Contact Information\nName: Soham Mahajan\nEmail: smahajan1101@gmail.com\nLinkedIn: linkedin.com/sohammahajAn\nLocation: Boston, MA\n\nTechnical Skills\nLanguages / Frameworks: Python, C/C++, Go, SQL, R, Bash",
+    ", Flask, FastAPI, PySpark\nAI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy\nDatabase / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake",
+    ", Teradata, Pinecone, Qdrant, FAISS\nCloud & MLOps: AWS \n\nWork Experience\nCompany: DIGITebl Private Limited \nPosition: Software Engineer Intern \nDuration: Sep 2020 - Jan 2021\n\nResponsibilities:\n- Built",
+    "REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a n",
+    "atural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decis",
+    "ion-making \n- Engineered scalable pipelines for processing over 200K PDF files\n\nProject Experience\nProject: AutoDeployX CI/CD Automation Framework\nResponsibilities:\n- Designed a full CI/CD pipeline in",
+    "corporating unit tests, linting, Docker image building, and vulnerability scanning \n- Integrated GitHub Actions for automatic deployment to an EC2-hosted environment \n- Set up post-deployment alerts t",
+    "o be sent to Slack for notification purposes"
+   ],
+   "display": [
+    "Contact Information\nName: Soham Mahajan\nEmail: smahajan1101@gmail.com\nLinkedIn: linkedin.com/sohammahajAn\nLocation: Boston, MA\n\nTechnical Skills\nLanguages / Frameworks: Python, C/C++, Go, SQL, R, Bash",
+    ", Flask, FastAPI, PySpark\nAI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy\nDatabase / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake",
+    ", Teradata, Pinecone, Qdrant, FAISS\nCloud & MLOps: AWS \n\nWork Experience\nCompany: DIGITebl Private Limited \nPosition: Software Engineer Intern \nDuration: Sep 2020 - Jan 2021\n\nResponsibilities:\n- Built",
+    " REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a n",
+    "atural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decis",
+    "ion-making \n- Engineered scalable pipelines for processing over 200K PDF files\n\nProject Experience\nProject: AutoDeployX CI/CD Automation Framework\nResponsibilities:\n- Designed a full CI/CD pipeline in",
+    "corporating unit tests, linting, Docker image building, and vulnerability scanning \n- Integrated GitHub Actions for automatic deployment to an EC2-hosted environment \n- Set up post-deployment alerts t",
+    "o be sent to Slack for notification purposes"
+   ]
+  }
+ ],
+ "chunks": [
+  {
+   "doc": 0,
+   "start": 0,
+   "end": 4,
+   "text": "SOHAM MAHAJAN smahajan1101@gmail.com| linkedin.com/sohammahajan | github.com/sohammahajan | Boston, MA SKILLS Languages / Frameworks: Python, C/C++, Go, SQL, R, Bash, Flask, FastAPI, PySpark AI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy Database / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake, Teradata, Pinecone, Qdrant, FAISS Cloud & MLOps: AWS (S3, Glue, SageMaker, EC2, Redshift), Azure, Docker, Kubernetes, GitHub Actions, Jenkins EDUCATION University Of Massachusetts Jan 2024 Aug 2025 Master of Science - Computer Science | GPA: 3.85/4 Vice President and College of Engineering Senator, Graduate Student Senate (GSS) Relevant Coursework: Advanced Machine Learning, Artificial Intelligence, Big Data Analytics, Database Design University Of Mumbai, India June 2019 - May 2023 Bachelor of Engineering - Computer Engineering | CGPA: 8.93/10 EXPERIENCE Bajaj Allianz Jan 2023 Dec 2023 Machine Learning Intern Designed and implemented real-time data pipelines using AWS and Databricks, improving processing efficiency time by 20%. Developed ML models for predictive inventory management using time-series forecasting and anomaly detection algorithms to anticipate stock demand, preventing shortages. Developed AI chatbot for inventory tracking, reducing stockout incidents by 20% through ML-based purchase predictions. Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%."
+  },
+  {
+   "doc": 0,
+   "start": 1,
+   "end": 5,
+   "text": "Developed ML models for predictive inventory management using time-series forecasting and anomaly detection algorithms to anticipate stock demand, preventing shortages. Developed AI chatbot for inventory tracking, reducing stockout incidents by 20% through ML-based purchase predictions. Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%. DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance."
+  },
+  {
+   "doc": 0,
+   "start": 2,
+   "end": 6,
+   "text": "Developed AI chatbot for inventory tracking, reducing stockout incidents by 20% through ML-based purchase predictions. Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%. DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance. Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing."
+  },
+  {
+   "doc": 0,
+   "start": 3,
+   "end": 7,
+   "text": "Created real-time data pipelines integrated with Tableau, enabling executive dashboards with predictive insights, cutting decision lag by 35%. DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance. Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing. Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%."
+  },
+  {
+   "doc": 0,
+   "start": 4,
+   "end": 8,
+   "text": "DIGITebl Private Limited Sep 2020 Jan 2021 Software Engineer Intern Built REST APIs in Python using Flask and PyTest, improving backend performance. Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing. Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%. RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks."
+  },
+  {
+   "doc": 0,
+   "start": 5,
+   "end": 9,
+   "text": "Automated deployments with Bash scripting and GitHub Actions, enhancing system stability with integration testing. Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%. RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks. Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior."
+  },
+  {
+   "doc": 0,
+   "start": 6,
+   "end": 10,
+   "text": "Collaborated in Agile sprints, refactored the legacy codebase and improved system throughput by 15%. RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks. Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior. Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency."
+  },
+  {
+   "doc": 0,
+   "start": 7,
+   "end": 11,
+   "text": "RESEARCH EXPERIENCE Adaptive Weight Decay and Batch Normalization for Sparse Feature Learning Feb 2025 - Present Researched how adaptive weight decay methods like AdaDecay and adaptive learning rate schedules affect feature sparsity, model convergence and generalization in neural networks. Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior. Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency. Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance."
+  },
+  {
+   "doc": 0,
+   "start": 8,
+   "end": 12,
+   "text": "Analyzed models under Gaussian and structured noise to evaluate robustness and gradient behavior. Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency. Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance. TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization."
+  },
+  {
+   "doc": 0,
+   "start": 9,
+   "end": 13,
+   "text": "Compared performance of AdaDecay and AdamW optimizers, focusing on training stability, sparsification and efficiency. Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance. TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization. Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making."
+  },
+  {
+   "doc": 0,
+   "start": 10,
+   "end": 14,
+   "text": "Conducted extensive experiments using PyTorch, NumPy, Matplotlib, step size variations and decay factors to enhance network performance. TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization. Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making. DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS)."
+  },
+  {
+   "doc": 0,
+   "start": 11,
+   "end": 15,
+   "text": "TECHNICAL PROJECTS AI-Enabled Natural Language Interface for Redshift Built a natural language interface using the OpenAI API to translate English queries into SQL for Redshift, improving accessibility and enabling seamless integration with Power BI for real-time visualization. Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making. DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS). Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search."
+  },
+  {
+   "doc": 0,
+   "start": 12,
+   "end": 16,
+   "text": "Implemented contextual suggestions, anomaly detection and predictive analytics to enhance decision-making. DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS). Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search. Deployed across domains like finance, operations and marketing for insights."
+  },
+  {
+   "doc": 0,
+   "start": 13,
+   "end": 17,
+   "text": "DocuQuery: Contextual Document Retrieval and QA System Engineered scalable pipelines to process 200K+ PDF files using transformer-based models, sentence embeddings and vector databases (FAISS). Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search. Deployed across domains like finance, operations and marketing for insights. AutoDeployX: CI/CD Automation Framework Designed a full CI/CD pipeline that runs unit tests, performs linting, builds Docker images and scans for vulnerabilities."
+  },
+  {
+   "doc": 0,
+   "start": 14,
+   "end": 18,
+   "text": "Enabled document-based question answering using OpenAI API, LangChain and Retrieval-Augmented Generation, with integrated OCR and semantic search. Deployed across domains like finance, operations and marketing for insights. AutoDeployX: CI/CD Automation Framework Designed a full CI/CD pipeline that runs unit tests, performs linting, builds Docker images and scans for vulnerabilities. Integrated GitHub Actions for automatic deployment to an EC2-hosted environment with post-deployment alerts sent to Slack."
+  },
+  {
+   "doc": 1,
+   "start": 0,
+   "end": 4,
+   "text": "Hello! I'm Soham Mahajan, a Software Engineer based in Boston. I have experience with various programming languages like Python, C/C++, and SQL, as well as frameworks like Flask and PySpark. I also have knowledge in AI/ML tools such as PyTorch and TensorFlow."
+  },
+  {
+   "doc": 1,
+   "start": 1,
+   "end": 5,
+   "text": "I'm Soham Mahajan, a Software Engineer based in Boston. I have experience with various programming languages like Python, C/C++, and SQL, as well as frameworks like Flask and PySpark. I also have knowledge in AI/ML tools such as PyTorch and TensorFlow. In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau."
+  },
+  {
+   "doc": 1,
+   "start": 2,
+   "end": 6,
+   "text": "I have experience with various programming languages like Python, C/C++, and SQL, as well as frameworks like Flask and PySpark. I also have knowledge in AI/ML tools such as PyTorch and TensorFlow. In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau. I also worked on projects involving natural language interfaces and predictive analytics."
+  },
+  {
+   "doc": 1,
+   "start": 3,
+   "end": 7,
+   "text": "I also have knowledge in AI/ML tools such as PyTorch and TensorFlow. In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau. I also worked on projects involving natural language interfaces and predictive analytics. At AutoDeployX, I designed a CI/CD automation framework that includes unit testing, Docker image building, and vulnerability scanning."
+  },
+  {
+   "doc": 1,
+   "start": 4,
+   "end": 8,
+   "text": "In my previous role at DIGITebl Private Limited, I improved backend performance by building REST APIs in Python and created real-time data pipelines integrated with Tableau. I also worked on projects involving natural language interfaces and predictive analytics. At AutoDeployX, I designed a CI/CD automation framework that includes unit testing, Docker image building, and vulnerability scanning. Feel free to reach out to me for more information or to connect on LinkedIn!"
+  },
+  {
+   "doc": 2,
+   "start": 0,
+   "end": 4,
+   "text": "Soham Mahajan is a skilled software engineer with experience in Python, C/C++, Go, SQL, R, and Bash. He has worked on projects involving AI/ML technologies such as PyTorch and TensorFlow, as well as databases like Oracle, MySQL, and PostgreSQL. At DIGITebl Private Limited, he developed REST APIs using Flask and PyTest, built real-time data pipelines, and implemented a natural language interface for translating English queries into SQL. Soham also designed a CI/CD automation framework for AutoDeployX, integrating GitHub Actions for automatic deployment to an EC2-hosted environment."
+  },
+  {
+   "doc": 3,
+   "start": 0,
+   "end": 4,
+   "text": "Contact Information\nName: Soham Mahajan\nEmail: smahajan1101@gmail.com\nLinkedIn: linkedin.com/sohammahajAn\nLocation: Boston, MA\n\nTechnical Skills\nLanguages / Frameworks: Python, C/C++, Go, SQL, R, Bash , Flask, FastAPI, PySpark\nAI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy\nDatabase / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake , Teradata, Pinecone, Qdrant, FAISS\nCloud & MLOps: AWS \n\nWork Experience\nCompany: DIGITebl Private Limited \nPosition: Software Engineer Intern \nDuration: Sep 2020 - Jan 2021\n\nResponsibilities:\n- Built REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a n"
+  },
+  {
+   "doc": 3,
+   "start": 1,
+   "end": 5,
+   "text": ", Flask, FastAPI, PySpark\nAI / ML: PyTorch, TensorFlow, Hugging Face, LangChain, BERT, RAG, MLflow, Keras, CUDA, SpaCy\nDatabase / Vector Stores: Oracle, MySQL, PostgreSQL, MongoDB, DynamoDB, Snowflake , Teradata, Pinecone, Qdrant, FAISS\nCloud & MLOps: AWS \n\nWork Experience\nCompany: DIGITebl Private Limited \nPosition: Software Engineer Intern \nDuration: Sep 2020 - Jan 2021\n\nResponsibilities:\n- Built REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a n atural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decis"
+  },
+  {
+   "doc": 3,
+   "start": 2,
+   "end": 6,
+   "text": ", Teradata, Pinecone, Qdrant, FAISS\nCloud & MLOps: AWS \n\nWork Experience\nCompany: DIGITebl Private Limited \nPosition: Software Engineer Intern \nDuration: Sep 2020 - Jan 2021\n\nResponsibilities:\n- Built REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a n atural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decis ion-making \n- Engineered scalable pipelines for processing over 200K PDF files\n\nProject Experience\nProject: AutoDeployX CI/CD Automation Framework\nResponsibilities:\n- Designed a full CI/CD pipeline in"
+  },
+  {
+   "doc": 3,
+   "start": 3,
+   "end": 7,
+   "text": "REST APIs in Python using Flask and PyTest to enhance backend performance\n- Created real-time data pipelines integrated with Tableau for executive dashboards with predictive insights \n- Developed a n atural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decis ion-making \n- Engineered scalable pipelines for processing over 200K PDF files\n\nProject Experience\nProject: AutoDeployX CI/CD Automation Framework\nResponsibilities:\n- Designed a full CI/CD pipeline in corporating unit tests, linting, Docker image building, and vulnerability scanning \n- Integrated GitHub Actions for automatic deployment to an EC2-hosted environment \n- Set up post-deployment alerts t"
+  },
+  {
+   "doc": 3,
+   "start": 4,
+   "end": 8,
+   "text": "atural language interface using the OpenAI API for translating English queries into SQL for Redshift \n- Implemented contextual suggestions, anomaly detection, and predictive analytics to improve decis ion-making \n- Engineered scalable pipelines for processing over 200K PDF files\n\nProject Experience\nProject: AutoDeployX CI/CD Automation Framework\nResponsibilities:\n- Designed a full CI/CD pipeline in corporating unit tests, linting, Docker image building, and vulnerability scanning \n- Integrated GitHub Actions for automatic deployment to an EC2-hosted environment \n- Set up post-deployment alerts t o be sent to Slack for notification purposes"
+  }
+ ]
+}
