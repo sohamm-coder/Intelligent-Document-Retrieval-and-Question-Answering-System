@@ -487,7 +487,7 @@ function wire() {
 }
 
 async function init() {
-  const res = await fetch("corpus.json");
+  const res = await fetch("corpus.json", { cache: "no-cache" });
   state.corpus = await res.json();
   renderExtract();
   renderSummaries();
