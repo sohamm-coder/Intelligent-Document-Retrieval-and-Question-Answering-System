@@ -72,6 +72,7 @@ with open(os.path.join(OUTPUT_DIR, "sentence_meta.txt"), "w", encoding="utf-8") 
     mf.writelines(line + "\n" for line in metadata)
 
 with open(os.path.join(OUTPUT_DIR, "sentences.txt"), "w", encoding="utf-8") as sf:
-    sf.writelines(line + "\n" for line in sentences)
+    # One chunk per line: flatten newlines so line i always matches vector i
+    sf.writelines(" ".join(line.split()) + "\n" for line in sentences)
 
 print(f"\n Indexed {len(sentences)} chunks successfully!")

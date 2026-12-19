@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligent Document Retrieval &amp; Question Answering · Soham Mahajan</title>
+  <meta name="description" content="A retrieval-augmented question answering system over PDFs: OCR + digital extraction, audience-aware summaries, MiniLM embeddings with a FAISS index, and GPT answers grounded in retrieved passages. Try the retrieval live in your browser.">
+  <meta property="og:title" content="Intelligent Document Retrieval & Question Answering">
+  <meta property="og:description" content="OCR → summaries → vector index → grounded answers. Ask the indexed document a question, live in your browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,700;1,7..72,400&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='3' width='20' height='26' rx='2' fill='%23172033'/%3E%3Crect x='9' y='12' width='14' height='5' fill='%23FFE14D'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">DocQA</a>
+      <nav aria-label="Sections">
+        <a href="#extract">Extract</a>
+        <a href="#summarize">Summarize</a>
+        <a href="#index">Index</a>
+        <a href="#answer">Ask</a>
+        <a href="#run">Run it</a>
+      </nav>
+      <a class="gh" id="gh-link" href="https://github.com/sohamm-coder/Intelligent-Document-Retrieval-and-Question-Answering-System" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Intelligent Document Retrieval &amp; Question Answering</h1>
+          <p class="lede">Drop in a PDF, digital or scanned. The system reads it with OCR, writes summaries for three kinds of reader, indexes it as vectors, and answers questions using only the passages it retrieves.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#answer">Ask the document a question</a>
+            <a class="btn btn-ghost" href="#extract">See how it works</a>
+          </div>
+        </div>
+
+        <figure class="hero-sheet" aria-label="A document page with retrieved passages highlighted">
+          <div class="sheet-paper">
+            <p class="sheet-line w90"></p>
+            <p class="sheet-line w70"></p>
+            <p class="sheet-line w95 mark m1"></p>
+            <p class="sheet-line w80 mark m2"></p>
+            <p class="sheet-line w60"></p>
+            <p class="sheet-line w85"></p>
+            <p class="sheet-line w75 mark m3"></p>
+            <p class="sheet-line w90"></p>
+            <p class="sheet-line w50"></p>
+          </div>
+          <figcaption>
+            <span class="q">“Which vector database does the DocuQuery project use?”</span>
+            <span class="a">FAISS, with sentence embeddings and the OpenAI API for answers.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ol class="flow" aria-label="Pipeline stages">
+          <li><a href="#extract"><b>Extract</b><span>PyMuPDF + Tesseract OCR</span></a></li>
+          <li><a href="#summarize"><b>Summarize</b><span>BART + GPT-3.5, three audiences</span></a></li>
+          <li><a href="#index"><b>Index</b><span>MiniLM embeddings in FAISS</span></a></li>
+          <li><a href="#answer"><b>Answer</b><span>Top-k retrieval → GPT-4</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STAGE 1 -->
+    <section class="stage" id="extract" aria-labelledby="extract-h">
+      <div class="wrap stage-grid">
+        <div class="stage-head">
+          <p class="step">Stage 1 of 4 <code>ocr_extract.py</code></p>
+          <h2 id="extract-h">Read every page, even the scanned ones</h2>
+          <p>Each PDF goes through two readers. PyMuPDF pulls the embedded text layer; pdf2image renders every page at 300 DPI and Tesseract reads the pixels, which catches headers, logos and scanned pages the text layer misses. The two outputs are merged, normalized to ASCII, whitespace-collapsed and de-duplicated line by line.</p>
+          <dl class="facts">
+            <div><dt>Input</dt><dd><code>data/raw_pdfs/*.pdf</code></dd></div>
+            <div><dt>Output</dt><dd><code>data/extracted_texts/*.txt</code></dd></div>
+            <div><dt>Characters extracted</dt><dd id="fact-chars">–</dd></div>
+          </dl>
+        </div>
+        <div class="extract-visual">
+          <div class="readers">
+            <div class="reader"><b>Digital layer</b><span>PyMuPDF <code>page.get_text()</code></span></div>
+            <div class="plus" aria-hidden="true">+</div>
+            <div class="reader"><b>Optical layer</b><span>Tesseract on 300 DPI renders</span></div>
+          </div>
+          <div class="merge-arrow" aria-hidden="true"></div>
+          <article class="textfile">
+            <header><code>Soham_Mahajan_MSCS25.txt</code><span>merged, cleaned</span></header>
+            <p id="extract-preview" class="textfile-body"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 2 -->
+    <section class="stage alt" id="summarize" aria-labelledby="summarize-h">
+      <div class="wrap stage-grid">
+        <div class="stage-head">
+          <p class="step">Stage 2 of 4 <code>generate_summaries.py</code></p>
+          <h2 id="summarize-h">One document, three readers</h2>
+          <p><code>facebook/bart-large-cnn</code> condenses the text in 1,024-character chunks. GPT-3.5 Turbo then rewrites that base summary for a student, a technical professional and a non-technical reader. The summaries are cached and indexed alongside the original, so questions can match either level of detail.</p>
+        </div>
+        <div class="summaries">
+          <div class="tabs" role="tablist" aria-label="Audience">
+            <button role="tab" id="tab-student" aria-controls="summary-panel" aria-selected="true" data-doc="Student summary">Student</button>
+            <button role="tab" id="tab-tech" aria-controls="summary-panel" aria-selected="false" data-doc="Technical summary">Technical professional</button>
+            <button role="tab" id="tab-non" aria-controls="summary-panel" aria-selected="false" data-doc="Non-technical summary">Non-technical reader</button>
+          </div>
+          <article class="summary-card" id="summary-panel" role="tabpanel" aria-labelledby="tab-student">
+            <p id="summary-text"></p>
+            <footer id="summary-file"></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 3 -->
+    <section class="stage" id="index" aria-labelledby="index-h">
+      <div class="wrap">
+        <div class="stage-head narrow">
+          <p class="step">Stage 3 of 4 <code>build_sentence_index.py</code></p>
+          <h2 id="index-h">Overlapping windows, turned into vectors</h2>
+          <p>Text is split into sentences and grouped into sliding windows of four sentences that move one sentence at a time, so an answer that spans a sentence boundary is never cut in half. Each window is embedded with <code>all-MiniLM-L6-v2</code> into 384 dimensions, L2-normalized, and stored in a FAISS <code>IndexFlatIP</code>, where inner product equals cosine similarity.</p>
+        </div>
+
+        <div class="index-grid">
+          <div class="window-demo">
+            <div class="window-controls">
+              <label for="window-pos">Window position</label>
+              <input type="range" id="window-pos" min="0" max="0" value="0">
+              <output id="window-out" for="window-pos">Chunk 1</output>
+            </div>
+            <ol class="sentences" id="window-sentences" aria-label="Sentences of the extracted text, current window highlighted"></ol>
+          </div>
+
+          <div class="index-stats">
+            <table>
+              <caption>What gets indexed</caption>
+              <thead><tr><th scope="col">Source</th><th scope="col">Sentences</th><th scope="col">Chunks</th></tr></thead>
+              <tbody id="stats-body"></tbody>
+              <tfoot><tr><th scope="row">Total</th><td id="stats-sent"></td><td id="stats-chunks"></td></tr></tfoot>
+            </table>
+          </div>
+        </div>
+
+        <figure class="map">
+          <div class="map-head">
+            <figcaption>
+              <h3>The index, flattened to two dimensions</h3>
+              <p>Every dot is one chunk, placed by the first two principal components of its 384-dimension embedding. Ask a question below and it appears here as a star, linked to the chunks it retrieved.</p>
+            </figcaption>
+            <ul class="legend" id="map-legend"></ul>
+          </div>
+          <div class="map-canvas" id="map-canvas">
+            <p class="map-empty" id="map-empty">The map is drawn in your browser once the embedding model loads.<br><button class="btn btn-ghost small" id="map-load" type="button">Load the model (about 23 MB)</button></p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STAGE 4 -->
+    <section class="stage alt" id="answer" aria-labelledby="answer-h">
+      <div class="wrap">
+        <div class="stage-head narrow">
+          <p class="step">Stage 4 of 4 <code>search_sentences.py</code></p>
+          <h2 id="answer-h">Ask the indexed document</h2>
+          <p>This runs the real retrieval step in your browser: the same MiniLM model embeds your question, it is scored against all 26 chunks, and the top matches are highlighted in the source text. Add an OpenAI key to have a GPT model write the answer from those passages with the project's RAG prompt.</p>
+        </div>
+
+        <div class="qa-grid">
+          <div class="qa-left">
+            <form id="ask-form" class="ask" autocomplete="off">
+              <label for="question" class="sr-only">Your question</label>
+              <input id="question" name="question" type="text" placeholder="e.g. What did he build at Bajaj Allianz?" required>
+              <button class="btn btn-primary" type="submit" id="ask-btn">Ask</button>
+            </form>
+            <div class="suggest" aria-label="Example questions">
+              <button type="button">Which vector database does DocuQuery use?</button>
+              <button type="button">What is his GPA at UMass?</button>
+              <button type="button">What research is he doing on optimizers?</button>
+              <button type="button">How was the CI/CD pipeline deployed?</button>
+            </div>
+
+            <div class="controls">
+              <label for="topk">Passages to retrieve <output id="topk-out" for="topk">3</output></label>
+              <input type="range" id="topk" min="1" max="6" value="3">
+            </div>
+
+            <details class="keybox" id="keybox">
+              <summary>Generate the answer with GPT</summary>
+              <p>Your key stays in this tab's memory and is sent only to <code>api.openai.com</code>. It is cleared when you close or reload the page.</p>
+              <label for="api-key">OpenAI API key</label>
+              <input id="api-key" type="password" placeholder="sk-..." spellcheck="false">
+              <label for="model">Model</label>
+              <input id="model" type="text" value="gpt-4o-mini" spellcheck="false">
+            </details>
+
+            <ol class="pipeline-status" id="status" aria-live="polite">
+              <li data-step="model">Load embedding model</li>
+              <li data-step="embed">Embed question</li>
+              <li data-step="search">Search 26 chunks</li>
+              <li data-step="generate">Write answer</li>
+            </ol>
+            <p class="progress" id="progress" hidden></p>
+
+            <article class="answer" id="answer-card" hidden>
+              <h3 id="answer-kind">Best-matching passage</h3>
+              <p id="answer-text"></p>
+              <p class="answer-note" id="answer-note"></p>
+            </article>
+
+            <div id="results" class="results"></div>
+          </div>
+
+          <div class="qa-right">
+            <div class="viewer">
+              <div class="viewer-tabs" role="tablist" aria-label="Indexed documents" id="viewer-tabs"></div>
+              <div class="viewer-page" id="viewer-page" tabindex="0" aria-label="Document text"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RUN -->
+    <section class="stage" id="run" aria-labelledby="run-h">
+      <div class="wrap run-grid">
+        <div>
+          <h2 id="run-h">Run the full pipeline</h2>
+          <p>Put PDFs in <code>data/raw_pdfs/</code>, set <code>OPENAI_API_KEY</code>, and run the four scripts in order. Tesseract and Poppler need to be installed for OCR.</p>
+<pre class="code"><code>pip install pymupdf pytesseract pdf2image pillow tqdm \
+  transformers torch sentence-transformers faiss-cpu \
+  scikit-learn openai
+
+python ocr_extract.py           # PDF → data/extracted_texts
+python generate_summaries.py    # → data/profession_summaries
+python build_sentence_index.py  # → vector_index/*.faiss
+python search_sentences.py      # interactive Q&amp;A</code></pre>
+        </div>
+        <div>
+          <h3>The prompt behind every answer</h3>
+<pre class="code"><code>You are a helpful assistant. Based on the context
+below, answer the question clearly.
+
+Context:
+{top_k_chunks}
+
+Question: {question}
+If the answer is not directly in the text, say
+"Not found in the provided context."
+Answer:</code></pre>
+          <p class="aside">Constraining the model to retrieved context, with an explicit way to say “not found”, is what keeps answers grounded instead of invented.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage alt" id="stack" aria-labelledby="stack-h">
+      <div class="wrap">
+        <h2 id="stack-h">Built with</h2>
+        <div class="stack">
+          <div><h3>Extraction</h3><p>PyMuPDF, Tesseract OCR, pdf2image, Pillow</p></div>
+          <div><h3>Language models</h3><p>BART large CNN, GPT-3.5 Turbo, GPT-4, Hugging Face Transformers</p></div>
+          <div><h3>Retrieval</h3><p>Sentence Transformers (all-MiniLM-L6-v2), FAISS, scikit-learn</p></div>
+          <div><h3>Runtime</h3><p>Python, PyTorch with CUDA when available; this site uses Transformers.js</p></div>
+        </div>
+        <h3 class="next-h">What comes next</h3>
+        <ul class="next">
+          <li>Hybrid keyword and semantic retrieval</li>
+          <li>Citations linking each answer to its page</li>
+          <li>Multi-document chat with conversation memory</li>
+          <li>Incremental indexing and metadata filters</li>
+          <li>Docker image and cloud deployment</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p><b>Soham Mahajan</b><br>MS Computer Science, University of Massachusetts Dartmouth</p>
+      <p class="foot-links">
+        <a href="https://github.com/sohamm-coder" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sohammahajan/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

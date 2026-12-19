@@ -4,6 +4,10 @@ An AI-powered Retrieval-Augmented Generation (RAG) system that extracts text fro
 
 The project combines OCR, document summarization, semantic search, vector embeddings, and large language models to enable accurate question answering over unstructured documents.
 
+**Live demo:** https://docqa.sohammahajan.com
+
+The project site walks through every stage with its real output and runs the retrieval step live in your browser (same `all-MiniLM-L6-v2` model and sliding-window chunks, via Transformers.js). Visitors can optionally add their own OpenAI key to generate answers with the project's RAG prompt.
+
 ---
 
 ## Features
@@ -193,6 +197,10 @@ vector_index/
 ├── sentence_meta.txt
 └── sentences.txt
 
+docs/                     # GitHub Pages site (index.html, app.js, styles.css, corpus.json)
+
+scripts/export_corpus.py  # regenerates docs/corpus.json from data/
+
 ocr_extract.py
 
 generate_summaries.py
@@ -241,6 +249,22 @@ to retrieve relevant document chunks instead of keyword matching.
 ## Retrieval-Augmented Generation
 
 GPT-4 receives only the retrieved document context, reducing hallucinations and improving response quality.
+
+---
+
+# Project Website
+
+The site in `docs/` is served by GitHub Pages straight from the `master` branch.
+
+1. In the repository, open **Settings → Pages**, set **Source** to **Deploy from a branch**, and pick `master` and `/docs` (one time).
+2. Push to `master`. The site is published at https://docqa.sohammahajan.com (custom domain set in Settings → Pages).
+3. After adding or re-processing documents, refresh the site's data:
+
+```
+python scripts/export_corpus.py
+```
+
+Phone numbers are stripped from the exported text because the site is public.
 
 ---
 
